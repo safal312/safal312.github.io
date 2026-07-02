@@ -6,7 +6,7 @@
 
   <title>Safal Shrestha</title>
 
-  <meta name="author" content="Jon Barron">
+  <meta name="author" content="Safal Shrestha">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
   <link rel="stylesheet" type="text/css" href="stylesheet.css">
@@ -22,30 +22,40 @@
 
 
           <table
+            class="profile-table"
             style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
             <tbody>
               <tr style="padding:0px">
-                <td style="padding:2.5%;width:63%;vertical-align:middle">
+                <td class="profile-copy" style="padding:2.5%;width:63%;vertical-align:middle">
                   <p class="name" style="text-align: center;">
                     Safal Shrestha
                   </p>
+                  <p class="tagline" style="text-align:center;">
+                    Efficient reasoning systems for LLMs and agents
+                  </p>
                   <p>
-                    I'm a research assistant in the Deep Learning Lab at <a href="https://nyuad.nyu.edu/en/">New York
-                      University Abu Dhabi</a> in Abu Dhabi, UAE, working under Prof. <a
-                      href="https://scholar.google.com/citations?user=RhUcYmQAAAAJ&hl=en">Keith Ross</a>.
-                    <!-- I work on LLMs, reinforcement learning, and interpretability.  -->
-                    <!-- At Google I've worked on <a href="https://www.google.com/glass/start/">Glass</a>,  <a href="https://ai.googleblog.com/2014/04/lens-blur-in-new-google-camera-app.html">Lens Blur</a>, <a href="https://ai.googleblog.com/2014/10/hdr-low-light-and-high-dynamic-range.html">HDR+</a>, <a href="https://blog.google/products/google-ar-vr/introducing-next-generation-jump/">VR</a>, <a href="https://ai.googleblog.com/2017/10/portrait-mode-on-pixel-2-and-pixel-2-xl.html">Portrait Mode</a>, <a href="https://ai.googleblog.com/2020/12/portrait-light-enhancing-portrait.html">Portrait Light</a>, <a href="https://blog.google/products/maps/three-maps-updates-io-2022/">Maps</a>, and <a href="https://research.google/blog/bringing-3d-shoppable-products-online-with-generative-ai/">Shopping</a>.
-		I did my PhD at <a href="http://www.eecs.berkeley.edu/">UC Berkeley</a>, where I was advised by <a href="http://www.cs.berkeley.edu/~malik/">Jitendra Malik</a>.
-		I've received the <a href="https://www.thecvf.com/?page_id=413#YRA">PAMI Young Researcher Award</a>. -->
+                    I am a research assistant at <a href="https://nyuad.nyu.edu/en/">New York
+                      University Abu Dhabi</a>, working on efficient reasoning systems: how LLMs
+                    and agents can reason, adapt, and generalize under realistic data, compute, and
+                    cost constraints.
+                  </p>
+                  <p>
+                    Through July 2026, I am in the Deep Learning Lab with Prof. <a
+                      href="https://scholar.google.com/citations?user=RhUcYmQAAAAJ&hl=en">Keith
+                      Ross</a>. After that, I will join the CIDSAI lab at NYUAD in a similar research
+                    role with Prof. Pierre Youssef.
                   </p>
                   <p style="text-align:center">
-                    <a href="mailto:ss13750@nyu.com">Email</a> &nbsp;/&nbsp;
+                    <a href="mailto:safal.shrestha@nyu.edu">Email</a> &nbsp;/&nbsp;
                     <a href="data/safal_cv.pdf">CV</a> &nbsp;/&nbsp;
                     <a href="https://scholar.google.com/citations?hl=en&user=z6GjhUgAAAAJ">Scholar</a> &nbsp;/&nbsp;
                     <a href="https://github.com/safal312/">Github</a>
                   </p>
+                  <p class="research-tags" style="text-align:center;">
+                    <span>LLM reasoning</span><span>AI efficiency</span><span>test-time scaling</span><span>interpretability</span>
+                  </p>
                 </td>
-                <td style="padding:2.5%;width:37%;max-width:37%">
+                <td class="profile-photo-cell" style="padding:2.5%;width:37%;max-width:37%">
                   <a href="images/me.jpeg"><img style="width:100%;max-width:100%;object-fit: cover; border-radius: 50%;"
                       alt="profile photo" src="images/me.jpeg" class="hoverZoomLink"></a>
                 </td>
@@ -61,6 +71,11 @@
                   <p>
                   <div style="max-height: 200px; overflow-y: auto; padding-right: 10px;">
                     <table style="width:100%; border:0px; border-spacing:0px; border-collapse:separate;">
+                      <tr>
+                        <td style="padding:2px 0; vertical-align:top; width:100px;">Feb 2026</td>
+                        <td style="padding:2px 0; vertical-align:top;">Started a project on cost-aware orchestration
+                          of heterogeneous LLM agents for long-horizon deep-search tasks.</td>
+                      </tr>
                       <tr>
                         <td style="padding:2px 0; vertical-align:top; width:100px;">Feb 2026</td>
                         <td style="padding:2px 0; vertical-align:top;">Two new papers on <a
@@ -91,9 +106,41 @@
                       <tr>
                         <td style="padding:16px;width:100%;vertical-align:middle">
                           <h2>Research</h2>
+                          <div class="research-summary">
+                            <p>
+                              My research studies <strong>efficient reasoning systems</strong>: models and agents that
+                              reason reliably while using limited data, compute, and cost budgets. I approach this through
+                              three connected directions:
+                            </p>
+                            <ul>
+                              <li><strong>Diagnosing reasoning failures:</strong> when and why LLMs fail to generalize
+                                on mathematical, logical, and code-like tasks.</li>
+                              <li><strong>Improving reasoning efficiently:</strong> sample-efficient post-training,
+                                distillation, failure-driven learning, and model-internal analysis.</li>
+                              <li><strong>Scaling agents cost-effectively:</strong> routing work across heterogeneous
+                                models, plans, and verifiers so test-time compute is spent where it matters.</li>
+                            </ul>
+                          </div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <table
+                    style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+                    <tbody>
+                      <tr>
+                        <td style="padding:16px;width:100%;vertical-align:middle">
+                          <h2>Current Direction</h2>
                           <p>
-                            I am interested in LLM Reasoning, Generalizability of LLMs, and Interpretability of
-                            Reasoning and Generalization in LLMs.
+                            I am especially interested in AI efficiency and cost savings for reasoning systems. My
+                            current project asks whether a system can learn to orchestrate a pool of large and small
+                            browsing agents, choosing when to spend extra test-time compute and when cheaper,
+                            redundant runs are enough.
+                          </p>
+                          <p>
+                            This line of work connects my prior projects on reasoning failures, RL/distillation,
+                            critical layers, and layer pruning with a new question: <strong>when is more computation
+                              actually worth it?</strong>
                           </p>
                         </td>
                       </tr>

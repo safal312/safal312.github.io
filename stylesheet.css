@@ -109,6 +109,81 @@ h2 {
   font-size: 32px;
 }
 
+.tagline {
+  margin: 6px 0 16px 0;
+  color: #4a5568;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.research-tags {
+  margin: 14px 0 0 0;
+}
+
+.research-tags span {
+  display: inline-block;
+  margin: 3px 4px;
+  padding: 4px 8px;
+  border: 1px solid #d7e2ef;
+  border-radius: 6px;
+  color: #375a7f;
+  background: #f7fbff;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.research-summary {
+  padding: 14px 16px;
+  border-left: 3px solid #1772d0;
+  background: #f8fbff;
+}
+
+.research-summary p {
+  margin-top: 0;
+}
+
+.research-summary ul {
+  margin: 8px 0 0 18px;
+  padding: 0;
+}
+
+.research-summary li {
+  margin: 6px 0;
+}
+
+@media (max-width: 620px) {
+  .profile-table,
+  .profile-table tbody,
+  .profile-table tr,
+  .profile-table td {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+  }
+
+  .profile-copy {
+    padding-bottom: 8px !important;
+  }
+
+  .profile-photo-cell {
+    padding-top: 0 !important;
+    text-align: center;
+  }
+
+  .profile-photo-cell img {
+    max-width: 180px !important;
+  }
+
+  .name {
+    padding-top: 10px;
+  }
+
+  .research-summary {
+    padding: 12px 14px;
+  }
+}
+
 .one {
   width: 160px;
   height: 160px;
