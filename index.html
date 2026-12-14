@@ -31,19 +31,20 @@
                     Safal Shrestha
                   </p>
                   <p class="tagline" style="text-align:center;">
-                    Efficient reasoning systems for LLMs and agents
+                    AI systems that know their own limits and their users' needs
                   </p>
                   <p>
-                    I am a research assistant at <a href="https://nyuad.nyu.edu/en/">New York
-                      University Abu Dhabi</a>, working on efficient reasoning systems: how LLMs
-                    and agents can reason, adapt, and generalize under realistic data, compute, and
-                    cost constraints.
+                    I am a Junior Research Scientist at <a href="https://nyuad.nyu.edu/en/">New York
+                      University Abu Dhabi</a>, advised by Prof. <a
+                      href="https://scholar.google.com/citations?user=RhUcYmQAAAAJ&hl=en">Keith Ross</a>
+                    and Prof. Pierre Youssef. I am also a
+                    <a href="https://sparai.org/">SPAR</a> Research Fellow, working with Dr. Aishwarya
+                    H. Balwani on how training shapes model behavior from the inside.
                   </p>
                   <p>
-                    Through July 2026, I am in the Deep Learning Lab with Prof. <a
-                      href="https://scholar.google.com/citations?user=RhUcYmQAAAAJ&hl=en">Keith
-                      Ross</a>. After that, I will join the CIDSAI lab at NYUAD in a similar research
-                    role with Prof. Pierre Youssef.
+                    I want to build AI systems that know both the limits of their own knowledge and the
+                    expectations of their users, and use both to decide when to act, when to ask, and
+                    when to defer.
                   </p>
                   <p style="text-align:center">
                     <a href="mailto:safal.shrestha@nyu.edu">Email</a> &nbsp;/&nbsp;
@@ -52,7 +53,7 @@
                     <a href="https://github.com/safal312/">Github</a>
                   </p>
                   <p class="research-tags" style="text-align:center;">
-                    <span>LLM reasoning</span><span>AI efficiency</span><span>test-time scaling</span><span>interpretability</span>
+                    <span>calibration</span><span>interpretability</span><span>personalization</span><span>human-AI collaboration</span><span>agents</span>
                   </p>
                 </td>
                 <td class="profile-photo-cell" style="padding:2.5%;width:37%;max-width:37%">
@@ -71,6 +72,21 @@
                   <p>
                   <div style="max-height: 200px; overflow-y: auto; padding-right: 10px;">
                     <table style="width:100%; border:0px; border-spacing:0px; border-collapse:separate;">
+                      <tr>
+                        <td style="padding:2px 0; vertical-align:top; width:100px;">2026</td>
+                        <td style="padding:2px 0; vertical-align:top;">"On the Limits of Layer Pruning for Generative
+                          Reasoning in LLMs" accepted to EACL 2027 Findings.</td>
+                      </tr>
+                      <tr>
+                        <td style="padding:2px 0; vertical-align:top; width:100px;">2026</td>
+                        <td style="padding:2px 0; vertical-align:top;">Selected as a SPAR (Supervised Program for
+                          Alignment Research) Fellow, studying subliminal learning with Dr. Aishwarya H. Balwani.</td>
+                      </tr>
+                      <tr>
+                        <td style="padding:2px 0; vertical-align:top; width:100px;">2026</td>
+                        <td style="padding:2px 0; vertical-align:top;">Our movie dataset paper is published in
+                          <em>Nature Scientific Data</em>.</td>
+                      </tr>
                       <tr>
                         <td style="padding:2px 0; vertical-align:top; width:100px;">Feb 2026</td>
                         <td style="padding:2px 0; vertical-align:top;">Started a project on cost-aware orchestration
@@ -108,18 +124,25 @@
                           <h2>Research</h2>
                           <div class="research-summary">
                             <p>
-                              My research studies <strong>efficient reasoning systems</strong>: models and agents that
-                              reason reliably while using limited data, compute, and cost budgets. I approach this through
-                              three connected directions:
+                              I study how to build AI systems that are aware of two things: the limits of their own
+                              knowledge and reasoning, and what the person they work with actually needs. I work on
+                              this along two axes:
                             </p>
                             <ul>
-                              <li><strong>Diagnosing reasoning failures:</strong> when and why LLMs fail to generalize
-                                on mathematical, logical, and code-like tasks.</li>
-                              <li><strong>Improving reasoning efficiently:</strong> sample-efficient post-training,
-                                distillation, failure-driven learning, and model-internal analysis.</li>
-                              <li><strong>Scaling agents cost-effectively:</strong> routing work across heterogeneous
-                                models, plans, and verifiers so test-time compute is spent where it matters.</li>
+                              <li><strong>Self-awareness:</strong> helping models recognize and communicate gaps in their
+                                knowledge and reasoning. Reading chain-of-thought in my math reasoning work, I kept seeing
+                                fluent reasoning with subtle errors and no sign of uncertainty. I am interested in
+                                internal signals of uncertainty, how training for calibration changes a model's internals,
+                                and harnesses that spend verification effort where the model is least sure.</li>
+                              <li><strong>User-awareness:</strong> helping systems learn what an individual user wants
+                                from a handful of interactions. Preferences are subjective and data is scarce, so I am
+                                interested in data-efficient continual learning, structured memory, and per-user rubrics
+                                that adapt to each person without collapsing everyone to the same answer.</li>
                             </ul>
+                            <p>
+                              Together, these point toward self-evolving, personal AI that stays transparent and
+                              useful without becoming sycophantic.
+                            </p>
                           </div>
                         </td>
                       </tr>
@@ -130,18 +153,25 @@
                     <tbody>
                       <tr>
                         <td style="padding:16px;width:100%;vertical-align:middle">
-                          <h2>Current Direction</h2>
+                          <h2>Current Work</h2>
+                          <ul>
+                            <li><strong>Subliminal learning (SPAR):</strong> models can pick up hidden traits from
+                              seemingly unrelated training data. I found that whether this happens can be predicted
+                              from the norm of the weight updates, a cheap internal signal that anticipates a change
+                              in behavior.</li>
+                            <li><strong>MathIdeaBench:</strong> a benchmark for how well AI systems help mathematicians
+                              generate research ideas. Experts often disagree with each other on which ideas are good,
+                              which motivates systems that adapt to individual users.</li>
+                            <li><strong>AdaDS:</strong> a multi-agent deep-search system where a well-designed memory
+                              lets cheap agents match a larger agent at 15% lower cost, with verifier-guided allocation
+                              of test-time compute.</li>
+                          </ul>
                           <p>
-                            I am especially interested in AI efficiency and cost savings for reasoning systems. My
-                            current project asks whether a system can learn to orchestrate a pool of large and small
-                            browsing agents, choosing when to spend extra test-time compute and when cheaper,
-                            redundant runs are enough.
+                            Before this, my work focused on LLM reasoning and efficiency: reasoning failures,
+                            RL vs. distillation, warmup training, critical layers, and layer pruning.
                           </p>
-                          <p>
-                            This line of work connects my prior projects on reasoning failures, RL/distillation,
-                            critical layers, and layer pruning with a new question: <strong>when is more computation
-                              actually worth it?</strong>
-                          </p>
+                          <h2>Publications</h2>
+                          <p style="font-size:small;">* equal contribution</p>
                         </td>
                       </tr>
                     </tbody>
@@ -165,13 +195,13 @@
                           </a>
                           <br>
                           <a href="https://scholar.google.com/citations?hl=en&user=z6GjhUgAAAAJ"><strong><u>Safal
-                                Shrestha</u></strong></a>,
-                          <a href="https://scholar.google.com/citations?user=d3YK_l4AAAAJ&hl=en">Anubhav Shrestha</a>,
+                                Shrestha</u></strong></a><span><em>*</em></span>,
+                          <a href="https://scholar.google.com/citations?user=d3YK_l4AAAAJ&hl=en">Anubhav Shrestha</a><span><em>*</em></span>,
                           <a href="https://scholar.google.com/citations?user=VNrmCEIAAAAJ&hl=en">Aadim Nepal</a>,
                           <a href="https://scholar.google.com/citations?user=z0vkkBwAAAAJ&hl=en">Minwu Kim</a>,
                           <a href="https://scholar.google.com/citations?user=RhUcYmQAAAAJ&hl=en">Keith Ross</a>
                           <br>
-                          <em>arXiv</em>, 2026
+                          <em>EACL Findings</em>, 2027
                           <br>
                           <a href="https://arxiv.org/abs/2602.01997">arXiv</a>
                           <p></p>
@@ -268,6 +298,8 @@
                                 Shrestha</u></strong></a>,
                           <a href="https://scholar.google.com/citations?user=d3YK_l4AAAAJ&hl=en">Anubhav Shrestha</a>,
                           <a href="https://scholar.google.com/citations?user=z0vkkBwAAAAJ&hl=en">Minwu Kim</a>,
+                          Jalal Naghiyev,
+                          Ravid Shwartz-Ziv,
                           <a href="https://scholar.google.com/citations?user=RhUcYmQAAAAJ&hl=en">Keith Ross</a>
                           <br>
                           <em>BlackboxNLP Workshop, EMNLP</em>, 2025
@@ -381,6 +413,27 @@
                           <p>
                             We find that as you increase the magnitude of numbers in simple math problems, LLMs get more
                             confused and commit logical errors (along with the expected arithmetic errors).
+                          </p>
+                        </td>
+                      </tr>
+
+                      <tr>
+                        <td style="padding:16px;width:20%;vertical-align:middle"></td>
+                        <td style="padding:8px;width:80%;vertical-align:middle">
+                          <span class="papertitle">Scene-level movie data from Amazon X-Ray combined with screenplays,
+                            subtitles, and IMDb</span>
+                          <br>
+                          <a href="https://scholar.google.com/citations?hl=en&user=z6GjhUgAAAAJ"><strong><u>Safal
+                                Shrestha</u></strong></a><span><em>*</em></span>,
+                          Yeonie Heo<span><em>*</em></span>,
+                          Alexander T. J. Barron,
+                          Minsu Park
+                          <br>
+                          <em>Nature Scientific Data</em>, 2026
+                          <p></p>
+                          <p>
+                            A scene-level dataset of Hollywood films linking Amazon X-Ray character appearances with
+                            screenplays, subtitles, and IMDb metadata, for studying character inclusion and interaction.
                           </p>
                         </td>
                       </tr>
